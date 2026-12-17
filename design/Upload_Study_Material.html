@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassShelf — Upload Material</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script data-stitch-original-src="2cd07cd82ed85a94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-bg': '#F6F8FC',
+        'navy-ink': '#101828',
+        'cobalt': '#2F5BEA',
+        'teal': '#0FA68A',
+        'coral': '#FF6B4A',
+        'amber': '#F5A524',
+        'light-primary': '#2F5BEA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF0FD',
+        'light-on-primary-container': '#163596',
+        'light-secondary': '#0B7A65',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2F7F2',
+        'light-on-secondary-container': '#085446',
+        'light-tertiary': '#925400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3DC',
+        'light-on-tertiary-container': '#6B3D00',
+        'light-error': '#C4321C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEAE5',
+        'light-on-error-container': '#8F2211',
+        'light-background': '#F6F8FC',
+        'light-on-background': '#101828',
+        'light-surface': '#F6F8FC',
+        'light-surface-dim': '#E6EBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4FA',
+        'light-surface-container': '#E9EEF7',
+        'light-surface-container-high': '#DEE5F2',
+        'light-surface-container-highest': '#D2DCEB',
+        'light-on-surface': '#101828',
+        'light-surface-variant': '#E6EBF5',
+        'light-on-surface-variant': '#475467',
+        'light-outline': '#667085',
+        'light-outline-variant': '#D0D7E5',
+        'light-inverse-surface': '#101828',
+        'light-inverse-on-surface': '#F6F8FC',
+        'light-inverse-primary': '#A4BCFA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #F6F8FC; color: #101828; }
+    h1, h2, .font-display { font-family: 'Bricolage Grotesque', sans-serif; }
+  </style>
+</head>
+<body class="bg-canvas-bg text-navy-ink min-h-screen antialiased">
+  <header class="bg-white border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <a href="../admin-dashboard/TeacherDashboard.html" class="flex items-center gap-3 shrink-0">
+          <span class="w-9 h-9 rounded-lg bg-cobalt text-white flex items-center justify-center font-display font-bold text-title-lg">C</span>
+          <span class="font-display font-bold text-headline-md text-navy-ink">ClassShelf Teacher</span>
+        </a>
+        <nav aria-label="Teacher navigation" class="hidden lg:flex items-center gap-5">
+          <a href="../admin-dashboard/TeacherDashboard.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink pb-1">Dashboard</a>
+          <a href="UploadMaterial.html" class="text-label-lg text-cobalt border-b-2 border-cobalt pb-1">Upload File</a>
+          <a href="../admin-files/ManageFiles.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink pb-1">Manage Files</a>
+          <a href="../admin-notices/ManageNotices.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink pb-1">Notices</a>
+          <a href="../admin-subjects/ManageSubjects.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink pb-1">Subjects</a>
+          <a href="../admin-classes/ManageClasses.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink pb-1">Class Codes</a>
+        </nav>
+      </div>
+      <a href="../admin-dashboard/TeacherDashboard.html" class="min-h-10 px-4 rounded-lg border border-light-outline-variant bg-white text-label-lg text-navy-ink inline-flex items-center">← Back to Dashboard</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-10 space-y-8">
+    <div>
+      <h1 class="font-display text-display-md-mobile sm:text-display-md text-navy-ink">Upload Study Material</h1>
+      <p class="text-body-md text-light-on-surface-variant mt-1">Drop one or many files, pick the class and unit, and add a short note for students.</p>
+    </div>
+
+    <form onsubmit="event.preventDefault(); document.getElementById(&#39;upload-success&#39;).classList.remove(&#39;hidden&#39;);" class="bg-white border border-light-outline-variant rounded-xl p-6 sm:p-8 space-y-6">
+      <!-- Drag & Drop Zone -->
+      <div class="border-2 border-dashed border-cobalt/50 bg-light-primary-container/40 rounded-xl p-8 text-center space-y-3">
+        <div class="w-12 h-12 rounded-xl bg-cobalt text-white mx-auto flex items-center justify-center">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+        </div>
+        <p class="font-display text-title-lg text-navy-ink">Drag and drop PDFs, DOCX, or images here</p>
+        <p class="text-body-sm text-light-on-surface-variant">You can select multiple files at once (up to 50 MB each)</p>
+        <label class="inline-flex items-center min-h-11 px-5 rounded-lg bg-white border border-light-outline-variant text-label-lg text-navy-ink cursor-pointer hover:bg-light-surface-container-low">
+          <span>Choose Files from Computer</span>
+          <input type="file" multiple class="sr-only">
+        </label>
+      </div>
+
+      <!-- Queued File & Progress Bar -->
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-4 space-y-2">
+        <div class="flex items-center justify-between gap-4">
+          <span class="text-body-sm font-medium text-navy-ink">Unit3_COCOMO_II_Notes.pdf (2.4 MB)</span>
+          <span class="font-mono text-mono-sm text-cobalt">100% Ready</span>
+        </div>
+        <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+          <div class="h-full bg-cobalt w-full rounded-full"></div>
+        </div>
+      </div>
+
+      <!-- Class, Subject, Unit -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <label for="up-class" class="block text-label-lg text-navy-ink mb-1.5">Class</label>
+          <select id="up-class" class="w-full h-12 px-3 rounded-lg border border-light-outline-variant bg-white text-body-md text-navy-ink">
+            <option selected>TY BSc IT Sem 5</option>
+            <option>TY BSc IT Sem 6</option>
+            <option>MSc IT</option>
+          </select>
+        </div>
+        <div>
+          <label for="up-subject" class="block text-label-lg text-navy-ink mb-1.5">Subject</label>
+          <select id="up-subject" class="w-full h-12 px-3 rounded-lg border border-light-outline-variant bg-white text-body-md text-navy-ink">
+            <option selected>Software Project Management</option>
+            <option>Enterprise Java</option>
+          </select>
+        </div>
+        <div>
+          <label for="up-unit" class="block text-label-lg text-navy-ink mb-1.5">Unit</label>
+          <select id="up-unit" class="w-full h-12 px-3 rounded-lg border border-light-outline-variant bg-white text-body-md text-navy-ink">
+            <option>Unit 1</option>
+            <option>Unit 2</option>
+            <option selected>Unit 3</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Title & Note -->
+      <div>
+        <label for="up-title" class="block text-label-lg text-navy-ink mb-1.5">Title shown to students</label>
+        <input id="up-title" type="text" value="COCOMO II &amp; Function Point Analysis" class="w-full h-12 px-4 rounded-lg border border-light-outline-variant bg-white text-body-md text-navy-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt focus:border-cobalt">
+      </div>
+
+      <div>
+        <label for="up-note" class="block text-label-lg text-navy-ink mb-1.5">Teacher&#39;s note (optional)</label>
+        <textarea id="up-note" rows="3" class="w-full p-4 rounded-lg border border-light-outline-variant bg-white text-body-md text-navy-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt focus:border-cobalt">Focus on the worked Function Point numerical on pages 7–10.</textarea>
+      </div>
+
+      <!-- Upload Success Banner -->
+      <div id="upload-success" class="hidden rounded-lg bg-light-secondary-container border border-light-secondary/30 p-4 flex items-center justify-between gap-4">
+        <p class="text-body-md font-medium text-light-on-secondary-container">File published! Students in TY BSc IT Sem 5 can now view and download it.</p>
+        <a href="../admin-files/ManageFiles.html" class="text-label-lg text-light-secondary underline shrink-0">View in Manage Files</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex flex-col sm:flex-row items-center justify-end gap-3 pt-2">
+        <button type="button" class="w-full sm:w-auto min-h-12 px-6 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink">Save as Draft</button>
+        <button type="submit" class="w-full sm:w-auto min-h-12 px-6 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg">Publish Now</button>
+      </div>
+    </form>
+  </main>
+
+
+</body></html>

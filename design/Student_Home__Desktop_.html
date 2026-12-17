@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassShelf — My Classes &amp; Study Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script data-stitch-original-src="2cd07cd82ed85a94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-bg': '#F6F8FC',
+        'navy-ink': '#101828',
+        'cobalt': '#2F5BEA',
+        'teal': '#0FA68A',
+        'coral': '#FF6B4A',
+        'amber': '#F5A524',
+        'light-primary': '#2F5BEA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF0FD',
+        'light-on-primary-container': '#163596',
+        'light-secondary': '#0B7A65',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2F7F2',
+        'light-on-secondary-container': '#085446',
+        'light-tertiary': '#925400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3DC',
+        'light-on-tertiary-container': '#6B3D00',
+        'light-error': '#C4321C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEAE5',
+        'light-on-error-container': '#8F2211',
+        'light-background': '#F6F8FC',
+        'light-on-background': '#101828',
+        'light-surface': '#F6F8FC',
+        'light-surface-dim': '#E6EBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4FA',
+        'light-surface-container': '#E9EEF7',
+        'light-surface-container-high': '#DEE5F2',
+        'light-surface-container-highest': '#D2DCEB',
+        'light-on-surface': '#101828',
+        'light-surface-variant': '#E6EBF5',
+        'light-on-surface-variant': '#475467',
+        'light-outline': '#667085',
+        'light-outline-variant': '#D0D7E5',
+        'light-inverse-surface': '#101828',
+        'light-inverse-on-surface': '#F6F8FC',
+        'light-inverse-primary': '#A4BCFA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F6F8FC;
+      color: #101828;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Bricolage Grotesque', sans-serif;
+    }
+    .book-stack {
+      perspective: 900px;
+    }
+    .book-volume {
+      border-radius: 10px 14px 14px 10px;
+      box-shadow: 0 10px 24px -6px rgba(16, 24, 40, 0.14), inset 14px 0 0 rgba(16, 24, 40, 0.14);
+      transition: transform 200ms ease-out;
+    }
+    .book-stack:hover .book-top {
+      transform: translateY(-4px) rotate(-1.5deg);
+    }
+  </style>
+</head>
+<body class="bg-canvas-bg text-navy-ink min-h-screen antialiased">
+  <!-- Top Navigation -->
+  <header class="bg-white border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-6 h-18 py-4 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-8">
+        <a href="StudentHomeDesktop.html" class="flex items-center gap-3 shrink-0">
+          <span class="w-9 h-9 rounded-lg bg-cobalt text-white flex items-center justify-center font-display font-bold text-title-lg">C</span>
+          <span class="font-display font-bold text-headline-md tracking-tight text-navy-ink">ClassShelf</span>
+        </a>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="StudentHomeDesktop.html" class="text-label-lg text-cobalt border-b-2 border-cobalt pb-1">My Classes</a>
+          <a href="../student-subject/SubjectDetail.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink transition-colors pb-1">Subjects</a>
+          <a href="../student-notices/Notices.html" class="text-label-lg text-light-on-surface-variant hover:text-navy-ink transition-colors pb-1">Notices</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-4 flex-1 max-w-md justify-end">
+        <form action="../student-search/SearchResults.html" class="relative w-full hidden sm:block">
+          <label for="top-search" class="sr-only">Search notes, subjects, or units</label>
+          <svg class="w-4 h-4 text-light-outline absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="top-search" type="search" placeholder="Search notes, subjects, or units..." class="w-full h-11 pl-10 pr-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-body-sm text-navy-ink placeholder:text-light-outline focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt focus:border-cobalt focus:bg-white transition-colors">
+        </form>
+        <a href="../student-login/StudentLogin.html" class="h-11 px-4 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center gap-2 shrink-0 transition-colors">
+          <span class="w-6 h-6 rounded-full bg-light-primary-container text-light-on-primary-container font-mono text-label-md flex items-center justify-center">AS</span>
+          <span class="hidden lg:inline">Aarav</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-10 space-y-12">
+    <!-- Welcome Hero: 12-col aligned -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white border border-light-outline-variant rounded-xl p-8 lg:p-10">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-md">
+          <span>BSc IT &amp; MSc IT Study Library</span>
+        </div>
+        <h1 class="font-display text-display-md-mobile sm:text-display-lg text-navy-ink">
+          Every lecture note, lab manual, and notice in one calm shelf.
+        </h1>
+        <p class="text-body-md text-light-on-surface-variant max-w-xl">
+          Open your joined classes below to browse unit-wise PDFs, documents, and diagrams shared directly by Prof. Deshmukh.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#my-classes" class="min-h-12 px-6 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg inline-flex items-center gap-2 transition-colors">
+            <span>Browse My Classes</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+          </a>
+          <a href="../student-join-class/JoinClass.html" class="min-h-12 px-5 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-navy-ink text-label-lg inline-flex items-center gap-2 transition-colors">
+            <span>Join another class</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Tactile 3D Stack of Books -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-end">
+        <div class="book-stack w-full max-w-sm space-y-3 py-2" aria-label="Stacked textbooks representing Sem 5, Sem 6, MSc IT, and Exam Notes">
+          <!-- Book 1 (Top) -->
+          <div class="book-volume book-top bg-amber text-navy-ink px-6 py-4 ml-8 mr-2 flex items-center justify-between border border-light-outline-variant/40">
+            <div>
+              <p class="text-label-md uppercase tracking-wide">Quick Revision</p>
+              <p class="font-display font-bold text-title-lg">Unit Summaries &amp; Notes</p>
+            </div>
+            <span class="font-mono text-mono-sm px-2.5 py-1 rounded bg-white/75 text-navy-ink">14 PDFs</span>
+          </div>
+          <!-- Book 2 -->
+          <div class="book-volume bg-coral text-navy-ink px-6 py-4 ml-2 mr-6 flex items-center justify-between">
+            <div>
+              <p class="text-label-md uppercase tracking-wide">Postgraduate</p>
+              <p class="font-display font-bold text-title-lg">MSc IT — Cloud &amp; ML</p>
+            </div>
+            <span class="font-mono text-mono-sm px-2.5 py-1 rounded bg-white/80 text-navy-ink">5 Subjects</span>
+          </div>
+          <!-- Book 3 -->
+          <div class="book-volume bg-teal text-navy-ink px-6 py-4 ml-6 mr-0 flex items-center justify-between">
+            <div>
+              <p class="text-label-md uppercase tracking-wide">Semester 6</p>
+              <p class="font-display font-bold text-title-lg">TY BSc IT — Sem 6</p>
+            </div>
+            <span class="font-mono text-mono-sm px-2.5 py-1 rounded bg-white/80 text-navy-ink">6 Subjects</span>
+          </div>
+          <!-- Book 4 (Base) -->
+          <div class="book-volume bg-cobalt text-white px-6 py-5 ml-0 mr-4 flex items-center justify-between">
+            <div>
+              <p class="text-label-md uppercase tracking-wide text-white/90">Semester 5</p>
+              <p class="font-display font-bold text-title-lg text-white">TY BSc IT — Sem 5</p>
+            </div>
+            <span class="font-mono text-mono-sm px-2.5 py-1 rounded bg-white text-navy-ink">6 Subjects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices Strip -->
+    <section aria-labelledby="notice-heading" class="bg-white border border-light-outline-variant rounded-xl p-5 sm:px-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start sm:items-center gap-4">
+        <span class="px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container text-label-md shrink-0">
+          Urgent Notice
+        </span>
+        <div>
+          <h2 id="notice-heading" class="sr-only">Pinned Teacher Notice</h2>
+          <p class="text-body-md text-navy-ink font-medium">
+            TY BSc IT Sem 5: Software Project Management Unit 3 viva schedule is now posted. Bring signed lab journals on Friday.
+          </p>
+        </div>
+      </div>
+      <a href="../student-notices/Notices.html" class="text-label-lg text-cobalt hover:underline shrink-0 inline-flex items-center gap-1.5">
+        <span>View Notices</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>
+      </a>
+    </section>
+
+    <!-- My Classes -->
+    <section id="my-classes" aria-labelledby="classes-heading" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h2 id="classes-heading" class="font-display text-headline-lg text-navy-ink">My Classes</h2>
+          <p class="text-body-md text-light-on-surface-variant mt-1">Select a joined class to open its subjects and study material.</p>
+        </div>
+        <a href="../student-join-class/JoinClass.html" class="min-h-11 px-4 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center gap-2 self-start sm:self-auto transition-colors">
+          <svg class="w-4 h-4 text-cobalt" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+          <span>Join another class</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <!-- Sem 5: Cobalt -->
+        <article class="bg-cobalt text-white rounded-xl p-6 flex flex-col justify-between h-full">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-white text-navy-ink text-label-md">Joined</span>
+              <span class="font-mono text-mono-sm text-white/90">TY-IT-S5</span>
+            </div>
+            <div>
+              <h3 class="font-display text-headline-md text-white">TY BSc IT — Sem 5</h3>
+              <p class="text-body-md text-white/90 mt-1">6 Subjects • 38 Notes</p>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-white/20 flex items-center justify-between">
+            <span class="text-label-md text-white/90">Updated today</span>
+            <a href="../student-subject/SubjectDetail.html" class="min-h-10 px-4 rounded-lg bg-white text-navy-ink hover:bg-light-surface-container-low text-label-lg inline-flex items-center gap-1.5 transition-colors">
+              <span>Enter</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Sem 6: Teal -->
+        <article class="bg-teal text-navy-ink rounded-xl p-6 flex flex-col justify-between h-full">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-white/75 text-navy-ink text-label-md">Joined</span>
+              <span class="font-mono text-mono-sm text-navy-ink">TY-IT-S6</span>
+            </div>
+            <div>
+              <h3 class="font-display text-headline-md text-navy-ink">TY BSc IT — Sem 6</h3>
+              <p class="text-body-md text-navy-ink/90 mt-1">6 Subjects • 29 Notes</p>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-navy-ink/15 flex items-center justify-between">
+            <span class="text-label-md text-navy-ink">Updated 2d ago</span>
+            <a href="../student-subject/SubjectDetail.html" class="min-h-10 px-4 rounded-lg bg-navy-ink text-white hover:bg-navy-ink/90 text-label-lg inline-flex items-center gap-1.5 transition-colors">
+              <span>Enter</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- MSc IT: Coral -->
+        <article class="bg-coral text-navy-ink rounded-xl p-6 flex flex-col justify-between h-full">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-white/75 text-navy-ink text-label-md">Joined</span>
+              <span class="font-mono text-mono-sm text-navy-ink">MSC-IT-01</span>
+            </div>
+            <div>
+              <h3 class="font-display text-headline-md text-navy-ink">MSc IT</h3>
+              <p class="text-body-md text-navy-ink/90 mt-1">5 Subjects • 24 Notes</p>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-navy-ink/15 flex items-center justify-between">
+            <span class="text-label-md text-navy-ink">Updated 3d ago</span>
+            <a href="../student-subject/SubjectDetail.html" class="min-h-10 px-4 rounded-lg bg-navy-ink text-white hover:bg-navy-ink/90 text-label-lg inline-flex items-center gap-1.5 transition-colors">
+              <span>Enter</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recent Notes -->
+    <section aria-labelledby="recent-heading" class="space-y-6">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 id="recent-heading" class="font-display text-headline-lg text-navy-ink">Recent Notes</h2>
+          <p class="text-body-md text-light-on-surface-variant mt-1">Latest files uploaded across your classes.</p>
+        </div>
+        <a href="../student-search/SearchResults.html" class="text-label-lg text-cobalt hover:underline">Browse all files</a>
+      </div>
+
+      <div class="bg-white border border-light-outline-variant rounded-xl divide-y divide-light-outline-variant">
+        <!-- Item 1 -->
+        <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-lg bg-light-error-container text-light-on-error-container font-mono font-semibold text-label-md flex items-center justify-center shrink-0">
+              PDF
+            </div>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="../student-file-viewer/FileViewer.html" class="font-display font-semibold text-title-lg text-navy-ink hover:text-cobalt transition-colors">
+                  Unit 3: COCOMO II Effort Estimation Models
+                </a>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container text-label-md">New</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant">
+                Software Project Management • TY BSc IT Sem 5 • Dec 15, 2026
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="../student-file-viewer/FileViewer.html" class="min-h-10 px-4 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center transition-colors">View</a>
+            <button type="button" class="min-h-10 px-4 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg inline-flex items-center gap-2 transition-colors">
+              <span>Download</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-lg bg-light-primary-container text-light-on-primary-container font-mono font-semibold text-label-md flex items-center justify-center shrink-0">
+              DOCX
+            </div>
+            <div class="space-y-1">
+              <a href="../student-file-viewer/FileViewer.html" class="font-display font-semibold text-title-lg text-navy-ink hover:text-cobalt transition-colors">
+                Practical 06: Docker Compose Multi-Container Lab
+              </a>
+              <p class="text-body-sm text-light-on-surface-variant">
+                Cloud Computing • MSc IT • Dec 13, 2026
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="../student-file-viewer/FileViewer.html" class="min-h-10 px-4 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center transition-colors">View</a>
+            <button type="button" class="min-h-10 px-4 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg inline-flex items-center gap-2 transition-colors">
+              <span>Download</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-lg bg-light-secondary-container text-light-on-secondary-container font-mono font-semibold text-label-md flex items-center justify-center shrink-0">
+              IMG
+            </div>
+            <div class="space-y-1">
+              <a href="../student-file-viewer/FileViewer.html" class="font-display font-semibold text-title-lg text-navy-ink hover:text-cobalt transition-colors">
+                TCP 3-Way Handshake &amp; Congestion Diagram
+              </a>
+              <p class="text-body-sm text-light-on-surface-variant">
+                Computer Networks • TY BSc IT Sem 6 • Dec 11, 2026
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="../student-file-viewer/FileViewer.html" class="min-h-10 px-4 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center transition-colors">View</a>
+            <button type="button" class="min-h-10 px-4 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg inline-flex items-center gap-2 transition-colors">
+              <span>Download</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subjects: Colourful Book-Cover Cards -->
+    <section aria-labelledby="subjects-heading" class="space-y-6">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 id="subjects-heading" class="font-display text-headline-lg text-navy-ink">Subjects</h2>
+          <p class="text-body-md text-light-on-surface-variant mt-1">Jump straight into a subject shelf.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- Subject 1 -->
+        <a href="../student-subject/SubjectDetail.html" class="group bg-white border border-light-outline-variant rounded-xl overflow-hidden flex flex-col h-full hover:border-cobalt transition-colors">
+          <div class="h-24 bg-cobalt p-5 flex items-end justify-between">
+            <span class="font-mono text-mono-sm text-white/90">SEM 5 • IT501</span>
+            <span class="px-2.5 py-0.5 rounded bg-white text-navy-ink text-label-md">5 Units</span>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1 space-y-4">
+            <div>
+              <h3 class="font-display text-title-lg text-navy-ink group-hover:text-cobalt transition-colors">Software Project Management</h3>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">12 PDFs • 3 Lab Sheets</p>
+            </div>
+            <span class="text-label-lg text-cobalt inline-flex items-center gap-1">Open shelf →</span>
+          </div>
+        </a>
+
+        <!-- Subject 2 -->
+        <a href="../student-subject/SubjectDetail.html" class="group bg-white border border-light-outline-variant rounded-xl overflow-hidden flex flex-col h-full hover:border-cobalt transition-colors">
+          <div class="h-24 bg-teal p-5 flex items-end justify-between">
+            <span class="font-mono text-mono-sm text-navy-ink">SEM 6 • IT602</span>
+            <span class="px-2.5 py-0.5 rounded bg-white/75 text-navy-ink text-label-md">4 Units</span>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1 space-y-4">
+            <div>
+              <h3 class="font-display text-title-lg text-navy-ink group-hover:text-cobalt transition-colors">Software Quality Assurance</h3>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">9 PDFs • 4 Test Plans</p>
+            </div>
+            <span class="text-label-lg text-cobalt inline-flex items-center gap-1">Open shelf →</span>
+          </div>
+        </a>
+
+        <!-- Subject 3 -->
+        <a href="../student-subject/SubjectDetail.html" class="group bg-white border border-light-outline-variant rounded-xl overflow-hidden flex flex-col h-full hover:border-cobalt transition-colors">
+          <div class="h-24 bg-coral p-5 flex items-end justify-between">
+            <span class="font-mono text-mono-sm text-navy-ink">MSC IT • MS104</span>
+            <span class="px-2.5 py-0.5 rounded bg-white/75 text-navy-ink text-label-md">6 Units</span>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1 space-y-4">
+            <div>
+              <h3 class="font-display text-title-lg text-navy-ink group-hover:text-cobalt transition-colors">Cloud Computing &amp; DevOps</h3>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">11 PDFs • 6 Lab Guides</p>
+            </div>
+            <span class="text-label-lg text-cobalt inline-flex items-center gap-1">Open shelf →</span>
+          </div>
+        </a>
+
+        <!-- Subject 4 -->
+        <a href="../student-subject/SubjectDetail.html" class="group bg-white border border-light-outline-variant rounded-xl overflow-hidden flex flex-col h-full hover:border-cobalt transition-colors">
+          <div class="h-24 bg-amber p-5 flex items-end justify-between">
+            <span class="font-mono text-mono-sm text-navy-ink">SEM 5 • IT503</span>
+            <span class="px-2.5 py-0.5 rounded bg-white/75 text-navy-ink text-label-md">5 Units</span>
+          </div>
+          <div class="p-5 flex flex-col justify-between flex-1 space-y-4">
+            <div>
+              <h3 class="font-display text-title-lg text-navy-ink group-hover:text-cobalt transition-colors">Enterprise Java &amp; APIs</h3>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">10 PDFs • 5 Code Packs</p>
+            </div>
+            <span class="text-label-lg text-cobalt inline-flex items-center gap-1">Open shelf →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-light-outline-variant bg-white mt-12">
+    <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-light-on-surface-variant">
+      <p>ClassShelf • Department of Information Technology</p>
+      <div class="flex items-center gap-6">
+        <a href="../admin-login/TeacherLogin.html" class="hover:text-navy-ink transition-colors">Teacher Portal</a>
+        <a href="../student-notices/Notices.html" class="hover:text-navy-ink transition-colors">Notices</a>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

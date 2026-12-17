@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassShelf — Join a Class</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script data-stitch-original-src="2cd07cd82ed85a94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-bg': '#F6F8FC',
+        'navy-ink': '#101828',
+        'cobalt': '#2F5BEA',
+        'teal': '#0FA68A',
+        'coral': '#FF6B4A',
+        'amber': '#F5A524',
+        'light-primary': '#2F5BEA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF0FD',
+        'light-on-primary-container': '#163596',
+        'light-secondary': '#0B7A65',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2F7F2',
+        'light-on-secondary-container': '#085446',
+        'light-tertiary': '#925400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3DC',
+        'light-on-tertiary-container': '#6B3D00',
+        'light-error': '#C4321C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEAE5',
+        'light-on-error-container': '#8F2211',
+        'light-background': '#F6F8FC',
+        'light-on-background': '#101828',
+        'light-surface': '#F6F8FC',
+        'light-surface-dim': '#E6EBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4FA',
+        'light-surface-container': '#E9EEF7',
+        'light-surface-container-high': '#DEE5F2',
+        'light-surface-container-highest': '#D2DCEB',
+        'light-on-surface': '#101828',
+        'light-surface-variant': '#E6EBF5',
+        'light-on-surface-variant': '#475467',
+        'light-outline': '#667085',
+        'light-outline-variant': '#D0D7E5',
+        'light-inverse-surface': '#101828',
+        'light-inverse-on-surface': '#F6F8FC',
+        'light-inverse-primary': '#A4BCFA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #F6F8FC; color: #101828; }
+    h1, h2, .font-display { font-family: 'Bricolage Grotesque', sans-serif; }
+  </style>
+</head>
+<body class="bg-canvas-bg text-navy-ink min-h-screen flex flex-col justify-between antialiased">
+  <header class="max-w-7xl w-full mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="../student-home-desktop/StudentHomeDesktop.html" class="flex items-center gap-3">
+      <span class="w-9 h-9 rounded-lg bg-cobalt text-white flex items-center justify-center font-display font-bold text-title-lg">C</span>
+      <span class="font-display font-bold text-headline-md text-navy-ink">ClassShelf</span>
+    </a>
+    <a href="../student-home-desktop/StudentHomeDesktop.html" class="min-h-10 px-4 rounded-lg border border-light-outline-variant bg-white text-label-lg text-navy-ink inline-flex items-center">My Classes</a>
+  </header>
+
+  <main class="max-w-lg w-full mx-auto px-6 py-10">
+    <div class="bg-white border border-light-outline-variant rounded-xl p-8 space-y-6">
+      <div class="flex items-center justify-between gap-2">
+        <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-md">Class Code</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" onclick="showState(&#39;default&#39;)" class="min-h-8 px-2.5 rounded border border-light-outline-variant text-label-md text-navy-ink">Default</button>
+          <button type="button" onclick="showState(&#39;error&#39;)" class="min-h-8 px-2.5 rounded border border-light-outline-variant text-label-md text-light-error">Invalid</button>
+          <button type="button" onclick="showState(&#39;success&#39;)" class="min-h-8 px-2.5 rounded border border-light-outline-variant text-label-md text-light-secondary">Success</button>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <h1 class="font-display text-display-md-mobile text-navy-ink">Join a class</h1>
+        <p class="text-body-md text-light-on-surface-variant">
+          Enter the class code shared by Prof. Deshmukh to unlock its subjects and study notes.
+        </p>
+      </div>
+
+      <form onsubmit="event.preventDefault(); showState(&#39;success&#39;);" class="space-y-4">
+        <div>
+          <label for="class-code" class="block text-label-lg text-navy-ink mb-2">Enter class code</label>
+          <input id="class-code" type="text" value="TY-IT-S5" placeholder="e.g. TY-IT-S5" class="w-full h-14 px-4 rounded-xl border-2 border-light-outline-variant bg-light-surface-container-low font-mono text-headline-md tracking-wider text-navy-ink uppercase focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt focus:border-cobalt focus:bg-white">
+        </div>
+
+        <!-- Invalid Code State -->
+        <div id="join-error" class="hidden rounded-lg bg-light-error-container border border-light-error/30 p-4 text-body-sm text-light-on-error-container">
+          That class code wasn&#39;t recognized or joining is currently turned off. Check with your teacher and try again.
+        </div>
+
+        <!-- Success State -->
+        <div id="join-success" class="hidden rounded-lg bg-light-secondary-container border border-light-secondary/30 p-4 space-y-2">
+          <p class="font-display font-semibold text-title-md text-light-on-secondary-container">Joined TY BSc IT — Sem 5!</p>
+          <p class="text-body-sm text-light-on-secondary-container">You now have access to all 6 subjects and 38 study files.</p>
+          <a href="../student-home-desktop/StudentHomeDesktop.html" class="inline-block text-label-lg text-light-secondary underline">Go to My Classes →</a>
+        </div>
+
+        <button type="submit" class="w-full min-h-12 px-6 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg transition-colors">
+          Join Class
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="max-w-7xl w-full mx-auto px-6 py-6 text-center text-body-sm text-light-on-surface-variant">
+    ClassShelf • Department of Information Technology
+  </footer>
+
+  <script>
+    function showState(state) {
+      document.getElementById('join-error').classList.toggle('hidden', state !== 'error');
+      document.getElementById('join-success').classList.toggle('hidden', state !== 'success');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "ClassShelf",
+  "description": "A calm, organized notes library and notice board for TY BSc IT and MSc IT classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

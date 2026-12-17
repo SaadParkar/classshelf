@@ -1,0 +1,416 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas-bg: #FAF6EC;
+  --color-navy-ink: #101828;
+  --color-cobalt: #2F5BEA;
+  --color-teal: #0FA68A;
+  --color-coral: #FF6B4A;
+  --color-amber: #F5A524;
+
+  --color-light-primary: #2F5BEA;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EBF0FD;
+  --color-light-on-primary-container: #163596;
+
+  --color-light-secondary: #0B7A65;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E2F7F2;
+  --color-light-on-secondary-container: #085446;
+
+  --color-light-tertiary: #925400;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FEF3DC;
+  --color-light-on-tertiary-container: #6B3D00;
+
+  --color-light-error: #C4321C;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFEAE5;
+  --color-light-on-error-container: #8F2211;
+
+  --color-light-background: #FAF6EC;
+  --color-light-on-background: #101828;
+  --color-light-surface: #FAF6EC;
+  --color-light-surface-dim: #EFE7D6;
+  --color-light-surface-bright: #FFFDF8;
+  --color-light-surface-container-lowest: #FFFDF8;
+  --color-light-surface-container-low: #F6F1E4;
+  --color-light-surface-container: #EFE7D5;
+  --color-light-surface-container-high: #E7DEC8;
+  --color-light-surface-container-highest: #DDD2BA;
+  --color-light-on-surface: #101828;
+  --color-light-surface-variant: #EFE7D6;
+  --color-light-on-surface-variant: #5A5243;
+  --color-light-outline: #7D725D;
+  --color-light-outline-variant: #D8CEB8;
+  --color-light-inverse-surface: #101828;
+  --color-light-inverse-on-surface: #FAF6EC;
+  --color-light-inverse-primary: #A4BCFA;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FAF6EC;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #FAF6EC;
+    color: var(--color-navy-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Warm solid study desk canvas (zero multi-layer radial rasterization during scroll) */
+.teacher-desk-bg,
+.study-desk-bg,
+.academic-grid-bg,
+.academic-grid-soft {
+  background-color: #FAF6EC;
+}
+
+/* Warm archival paper surface for panels, folders, and ledgers */
+.shelf-panel {
+  background-color: #FFFDF8;
+  border: 1px solid #D8CEB8;
+  box-shadow: 0 2px 6px rgba(45, 34, 16, 0.05);
+}
+
+.shelf-card {
+  background-color: #FFFDF9;
+  border: 1px solid #DDD2BA;
+  box-shadow: 0 1px 3px rgba(45, 34, 16, 0.04);
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shelf-card:hover {
+  transform: translate3d(0, -2px, 0);
+}
+
+/* Unified tactile paper inputs, search bars & textareas */
+.cs-input,
+.cs-textarea {
+  font-family: var(--font-body);
+  background-color: #FFFDF9;
+  border: 1px solid #D4CBB6;
+  color: #101828;
+  caret-color: #2F5BEA;
+  transition:
+    background-color 140ms ease-out,
+    border-color 140ms ease-out;
+}
+
+.cs-input::placeholder,
+.cs-textarea::placeholder {
+  color: #8A7F6B;
+}
+
+.cs-input:hover:not(:disabled):not(:focus),
+.cs-textarea:hover:not(:disabled):not(:focus) {
+  background-color: #FFFFFF;
+  border-color: #BBAE93;
+}
+
+.cs-input:focus,
+.cs-textarea:focus,
+.cs-input:focus-visible,
+.cs-textarea:focus-visible {
+  outline: none;
+  background-color: #FFFFFF;
+  border-color: #2F5BEA;
+  box-shadow: 0 0 0 3px rgba(47, 91, 234, 0.14);
+}
+
+.cs-input:disabled,
+.cs-textarea:disabled {
+  opacity: 0.58;
+  cursor: not-allowed;
+  background-color: #F4EDE0;
+}
+
+/* Custom Dropdown Panel (solid crisp cream paper, lightweight shadow) */
+.cs-dropdown-panel {
+  background-color: #FFFDF8;
+  border: 1px solid #D4CBB6;
+  box-shadow: 0 10px 22px -6px rgba(45, 34, 16, 0.16);
+}
+
+/* Tactile CSS Book Stack (Auth showcase, zero scroll lag) */
+.book-volume {
+  position: relative;
+  border-radius: 8px 14px 14px 8px;
+  border-left: 12px solid rgba(16, 24, 40, 0.22);
+  box-shadow: 0 4px 10px -4px rgba(16, 24, 40, 0.16);
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.book-stack:hover .book-volume-top {
+  transform: translate3d(0, -3px, 0);
+}
+
+.book-volume:hover {
+  transform: translate3d(4px, -2px, 0);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Study Desk Typography */
+.font-fraunces {
+  font-family: "Fraunces", Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+.font-inter {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Fast, zero-lag CSS Page-Turn Transition:
+   Uses animation-fill-mode: backwards so once settled (150ms) ZERO transform layer remains on the page wrapper! */
+@keyframes cs-page-turn-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.cs-page-turn {
+  animation: cs-page-turn-in 150ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+/* Sticky bar GPU isolation so scrolling document content never repaints header */
+.cs-sticky-gpu {
+  transform: translateZ(0);
+  contain: layout style;
+}
+
+/* Desk Quick Action 1: Open Manila Folder (transform-only) */
+.desk-folder-sheet {
+  transition: transform 170ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-folder-flap {
+  transform-origin: bottom center;
+  transition: transform 170ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-folder-wrap:hover .desk-folder-sheet,
+.desk-folder-wrap[data-dragging="true"] .desk-folder-sheet {
+  transform: translate3d(0, -8px, 0);
+}
+
+.desk-folder-wrap:hover .desk-folder-flap,
+.desk-folder-wrap[data-dragging="true"] .desk-folder-flap {
+  transform: translate3d(0, 2px, 0);
+}
+
+/* Desk Quick Action 2: Pinned Sticky Note (1 crisp shadow + transform-only) */
+.desk-sticky-note {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 3px 8px -2px rgba(74, 53, 16, 0.14);
+}
+
+.desk-sticky-peel {
+  transform-origin: top left;
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-sticky-note:hover {
+  transform: translate3d(0, -3px, 0);
+}
+
+.desk-sticky-note:hover .desk-sticky-peel {
+  transform: scale(1.16);
+}
+
+/* Desk Quick Action 3: Layered Index Tabs Stack (transform-only) */
+.desk-index-back-1,
+.desk-index-back-2,
+.desk-index-front {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-index-stack:hover .desk-index-back-1 {
+  transform: translate3d(-3px, -4px, 0);
+}
+
+.desk-index-stack:hover .desk-index-back-2 {
+  transform: translate3d(3px, -2px, 0);
+}
+
+.desk-index-stack:hover .desk-index-front {
+  transform: translate3d(0, -3px, 0);
+}
+
+/* Wooden Bookshelf Ledge (crisp border + single light shadow for instant scroll) */
+.wooden-shelf-plank {
+  background-color: #B47D47;
+  border-top: 2px solid #D9A86F;
+  border-bottom: 4px solid #865428;
+  box-shadow: 0 6px 12px -6px rgba(68, 42, 18, 0.36);
+}
+
+/* 3D Hardcover Shelf Book (crisp borders instead of 5 stacked inset shadows -> smooth 120fps scroll) */
+.shelf-book-3d {
+  position: relative;
+  border-left-width: 12px !important;
+  border-top-width: 4px !important;
+  box-shadow: 0 6px 12px -6px rgba(16, 24, 40, 0.28);
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shelf-book-3d:hover {
+  transform: translate3d(0, -7px, 0);
+}
+
+.shelf-book-3d[data-selected="true"] {
+  transform: translate3d(0, -9px, 0);
+  outline: 2.5px solid #101828;
+  outline-offset: 2px;
+}
+
+/* Paper Sheets (light single shadow, subtle transform on hover only — zero static rotation rasterization overhead) */
+.paper-fan-sheet {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 2px 6px -2px rgba(45, 34, 16, 0.12);
+}
+
+@media (min-width: 768px) {
+  .paper-fan-sheet[data-fan-idx="1"],
+  .paper-fan-sheet[data-fan-idx="3"],
+  .paper-fan-sheet[data-fan-idx="5"] {
+    transform: translate3d(0, 3px, 0);
+  }
+  .paper-fan-sheet:hover {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+
+/* Archival Bookbinding Spine Line at top of navbar */
+.cs-spine-ribbon {
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #2F5BEA 0%,
+    #2F5BEA 32%,
+    #0FA68A 46%,
+    #F5A524 72%,
+    #FF6B4A 100%
+  );
+}
+
+/* Navbar refined ink underline (compositor-only scaleX, 150ms) */
+.cs-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 2px;
+  height: 2.5px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #2F5BEA 0%, #0FA68A 100%);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cs-nav-link:hover::after,
+.cs-nav-link:focus-visible::after {
+  transform: scaleX(0.75);
+}
+
+.cs-nav-link[data-active="true"]::after {
+  transform: scaleX(1);
+  height: 3px;
+}
+
+/* Interactive Header Desk Still-Life (real buttons, 150ms transform + opacity only) */
+.desk-ill-item {
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-ill-book:hover,
+.desk-ill-book:focus-visible {
+  transform: translate3d(5px, -2px, 0);
+}
+
+.desk-ill-book:active {
+  transform: translate3d(2px, 0, 0);
+}
+
+.desk-ill-notes:hover,
+.desk-ill-notes:focus-visible,
+.desk-ill-mug:hover,
+.desk-ill-mug:focus-visible {
+  transform: translate3d(0, -4px, 0);
+}
+
+.desk-ill-notes:active,
+.desk-ill-mug:active {
+  transform: translate3d(0, -1px, 0);
+}
+
+.desk-ill-label {
+  opacity: 0;
+  transform: translate3d(0, 3px, 0);
+  transition:
+    opacity 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desk-ill-item:hover .desk-ill-label,
+.desk-ill-item:focus-visible .desk-ill-label {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (max-width: 767px) {
+  .shelf-book-3d:hover,
+  .shelf-book-3d[data-selected="true"] {
+    transform: translate3d(0, -4px, 0);
+  }
+  .desk-folder-wrap:hover .desk-folder-flap {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-page-turn {
+    animation: none !important;
+  }
+  .book-volume,
+  .shelf-card,
+  .desk-folder-sheet,
+  .desk-folder-flap,
+  .desk-sticky-note,
+  .desk-sticky-peel,
+  .desk-index-back-1,
+  .desk-index-back-2,
+  .desk-index-front,
+  .shelf-book-3d,
+  .paper-fan-sheet,
+  .cs-nav-link::after,
+  .desk-ill-item,
+  .desk-ill-label {
+    transition: none !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassShelf — File Viewer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script data-stitch-original-src="2cd07cd82ed85a94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas-bg': '#F6F8FC',
+        'navy-ink': '#101828',
+        'cobalt': '#2F5BEA',
+        'teal': '#0FA68A',
+        'coral': '#FF6B4A',
+        'amber': '#F5A524',
+        'light-primary': '#2F5BEA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF0FD',
+        'light-on-primary-container': '#163596',
+        'light-secondary': '#0B7A65',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2F7F2',
+        'light-on-secondary-container': '#085446',
+        'light-tertiary': '#925400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3DC',
+        'light-on-tertiary-container': '#6B3D00',
+        'light-error': '#C4321C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEAE5',
+        'light-on-error-container': '#8F2211',
+        'light-background': '#F6F8FC',
+        'light-on-background': '#101828',
+        'light-surface': '#F6F8FC',
+        'light-surface-dim': '#E6EBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4FA',
+        'light-surface-container': '#E9EEF7',
+        'light-surface-container-high': '#DEE5F2',
+        'light-surface-container-highest': '#D2DCEB',
+        'light-on-surface': '#101828',
+        'light-surface-variant': '#E6EBF5',
+        'light-on-surface-variant': '#475467',
+        'light-outline': '#667085',
+        'light-outline-variant': '#D0D7E5',
+        'light-inverse-surface': '#101828',
+        'light-inverse-on-surface': '#F6F8FC',
+        'light-inverse-primary': '#A4BCFA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #F6F8FC; color: #101828; }
+    h1, h2, h3, .font-display { font-family: 'Bricolage Grotesque', sans-serif; }
+  </style>
+</head>
+<body class="bg-canvas-bg text-navy-ink min-h-screen antialiased">
+  <!-- Top Bar -->
+  <header class="bg-white border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <a href="../student-subject/SubjectDetail.html" class="min-h-10 px-3.5 rounded-lg border border-light-outline-variant bg-white hover:bg-light-surface-container-low text-label-lg text-navy-ink inline-flex items-center gap-2">
+          <span>← Back to Subject</span>
+        </a>
+        <div>
+          <p class="text-label-md text-light-on-surface-variant">TY BSc IT Sem 5 • Software Project Management • Unit 3</p>
+          <h1 class="font-display text-title-lg sm:text-headline-md text-navy-ink">COCOMO II &amp; Function Point Analysis</h1>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" class="min-h-11 px-5 rounded-lg bg-cobalt hover:bg-light-on-primary-container text-white text-label-lg inline-flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span>Download PDF (2.4 MB)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Document Preview Stage (8 cols) -->
+      <section aria-label="Document Preview" class="lg:col-span-8 bg-white border border-light-outline-variant rounded-xl overflow-hidden">
+        <!-- Toolbar -->
+        <div class="px-5 py-3.5 border-b border-light-outline-variant bg-light-surface-container-low flex items-center justify-between gap-4">
+          <span class="font-mono text-mono-sm text-navy-ink">Page 1 of 14</span>
+          <div class="flex items-center gap-2">
+            <button type="button" class="min-h-9 px-3 rounded border border-light-outline-variant bg-white text-label-md text-navy-ink">100%</button>
+            <button type="button" class="min-h-9 px-3 rounded border border-light-outline-variant bg-white text-label-md text-navy-ink">Fit Width</button>
+          </div>
+        </div>
+        <!-- Clean Paper Page Preview -->
+        <div class="p-6 sm:p-10 bg-light-surface-container-low/50">
+          <article class="bg-white border border-light-outline-variant rounded-lg p-8 sm:p-10 max-w-2xl mx-auto space-y-6 shadow-sm">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <span class="font-mono text-mono-sm text-cobalt">UNIT 03 • LECTURE NOTES</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">IT501</span>
+            </div>
+            <h2 class="font-display text-headline-lg text-navy-ink">COCOMO II Effort Estimation</h2>
+            <p class="text-body-md text-navy-ink leading-relaxed">
+              The Constructive Cost Model (COCOMO II) estimates software development effort in person-months based on project size (KSLOC or Function Points) and 17 effort multipliers.
+            </p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-5 font-mono text-body-sm text-navy-ink">
+              Effort (PM) = A × (Size)<sup>E</sup> × ∏ EM<sub>i</sub>
+            </div>
+            <div class="space-y-2">
+              <h3 class="font-display text-title-lg text-navy-ink">Key Scale Factors</h3>
+              <ul class="list-disc pl-5 space-y-1.5 text-body-md text-light-on-surface-variant">
+                <li>Precedentedness (PREC) — familiarity with similar systems</li>
+                <li>Development Flexibility (FLEX) — strictness of requirements</li>
+                <li>Architecture / Risk Resolution (RESL) — early design validation</li>
+                <li>Team Cohesion (TEAM) — stakeholder &amp; developer alignment</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Teacher's Note & Navigation Side Panel (4 cols) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <!-- Teacher's Note -->
+        <div class="bg-white border border-light-outline-variant rounded-xl p-6 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container font-display font-bold text-title-md flex items-center justify-center">PD</span>
+            <div>
+              <h2 class="font-display text-title-lg text-navy-ink">Teacher&#39;s Note</h2>
+              <p class="text-body-sm text-light-on-surface-variant">Prof. Deshmukh • Dec 15, 2026</p>
+            </div>
+          </div>
+          <p class="text-body-md text-navy-ink leading-relaxed">
+            Focus on the worked Function Point numerical on pages 7–10. One 8-mark question in the internal exam will be directly based on this formula.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container text-label-md">Exam Important</span>
+            <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container text-label-md">PDF • 14 Pages</span>
+          </div>
+        </div>
+
+        <!-- Prev / Next File -->
+        <div class="bg-white border border-light-outline-variant rounded-xl p-6 space-y-4">
+          <h2 class="font-display text-title-lg text-navy-ink">More in Unit 3</h2>
+          <div class="space-y-3">
+            <a href="FileViewer.html" class="block p-4 rounded-lg border border-light-outline-variant hover:border-cobalt bg-light-surface-container-low/50 transition-colors">
+              <span class="text-label-md text-light-on-surface-variant">← Previous File</span>
+              <p class="font-display font-semibold text-title-md text-navy-ink mt-1">PERT / CPM Critical Path Worksheet</p>
+            </a>
+            <a href="FileViewer.html" class="block p-4 rounded-lg border border-light-outline-variant hover:border-cobalt bg-light-surface-container-low/50 transition-colors">
+              <span class="text-label-md text-light-on-surface-variant">Next File →</span>
+              <p class="font-display font-semibold text-title-md text-navy-ink mt-1">Gantt Chart &amp; Milestone Diagram</p>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+
+</body></html>
